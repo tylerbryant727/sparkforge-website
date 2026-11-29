@@ -1,4 +1,5 @@
-import Link from "next/link";\nimport {services} from "@/data/site";
+import Link from "next/link";
+import {services} from "@/data/site";
 export const metadata={title:"About"};
 const principles=[["Innovation with purpose","Technology selected to solve a real need."],["Engineering excellence","Thoughtful architecture, implementation and testing."],["Collaboration","Clear communication across clients and specialists."],["Accountability","Ownership from discovery through delivery."],["Adaptability","Practical responses to changing requirements."],["Continuous development","Learning and improving across disciplines."]];
 export default function About(){return <main>
