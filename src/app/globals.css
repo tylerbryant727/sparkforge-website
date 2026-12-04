@@ -202,3 +202,12 @@ input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-vis
 .about-delivery-note p{margin:5px 0 0;color:#cbd6e3;font-size:11px;line-height:1.8}
 @media(max-width:760px){.about-disciplines-heading{grid-template-columns:1fr;gap:12px}.about-discipline-grid{grid-template-columns:1fr}.about-delivery-note{align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){.about-discipline,.about-discipline-arrow{transition:none}.about-discipline:hover{transform:none}}
+
+/* Eighth service division — consulting and engineering partnerships */
+.service-card-7 .service-visual{background:linear-gradient(135deg,#173b66,#d4a742)}
+.service-card-7 .service-visual i:nth-child(1){transform:rotate(45deg) scale(.72)}
+.service-card-7 .service-visual i:nth-child(2){transform:rotate(-45deg) scale(.72)}
+.service-card-7 .service-visual i:nth-child(3){transform:rotate(90deg) scale(.5)}
+.service-hero-visual-8 .service-hero-core{background:linear-gradient(135deg,var(--navy),var(--gold))}
+.service-hero-visual-8 .orbit-a{border-color:var(--gold)}
+.service-hero-visual-8 .orbit-b{border-color:var(--orange)}
