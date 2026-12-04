@@ -2,7 +2,7 @@
 import {useEffect,useRef,useState} from "react";
 
 const DRAFT_KEY="sparkforge-project-enquiry-draft-v1";
-const divisions=["AI Development & Intelligent Systems","Business Automation & Integration","Web, Software & SaaS","eCommerce & Digital Commerce","CRM, Communication & Infrastructure","Specialized Digital Solutions","Interactive Applications & Game Development"];
+const divisions=["AI Development, Intelligent Systems & Automation","CRM, Sales Intelligence & Business Integrations","Custom Software, Web, SaaS & Mobile Development","eCommerce & Digital Commerce","Communication, VoIP & Technical Infrastructure","Creative Technology, Media & Digital Production","Interactive Applications, Game Development & Immersive Technology","Technical Consulting, Engineering & Project Partnerships"];
 const budgets=["Under $500","$500–$1,500","$1,500–$5,000","$5,000–$10,000","$10,000+","To be discussed","Custom"];
 const timelines=["As soon as possible","Within 2–4 weeks","Within 1–3 months","Flexible","Custom"];
 type Draft=Record<string,string>;
