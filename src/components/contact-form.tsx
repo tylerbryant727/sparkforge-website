@@ -63,7 +63,7 @@ export function ContactForm(){
     const encoded=new URLSearchParams(Array.from(formData.entries()).map(([key,value])=>[key,String(value)] as [string,string]));
     encoded.set("form-name","project-enquiry");
     try{
-      const response=await fetch("/__forms.html",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:encoded.toString()});
+      const response=await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:encoded.toString()});
       if(!response.ok)throw new Error("The enquiry could not be submitted.");
       localStorage.removeItem(DRAFT_KEY);
       setDraft(emptyDraft);setSavedAt("");setShowDraftNotice(false);setSubmitted(true);formElement.reset();
@@ -73,7 +73,7 @@ export function ContactForm(){
   }
   if(submitted)return <div className="card contact-form thanks-panel" role="status"><span className="eyebrow">Enquiry received</span><h2>Thank you for reaching out.</h2><p>Your project enquiry has been submitted. Our team will review the details and follow up using the contact information you provided.</p><button className="btn btn-outline" type="button" onClick={()=>{setSubmitted(false);setDraft(emptyDraft)}}>Send another enquiry</button></div>;
   const common={onChange:update};
-  return <form ref={formRef} className="card contact-form" name="project-enquiry" method="POST" onSubmit={handleSubmit}>
+  return <form ref={formRef} className="card contact-form" name="project-enquiry" method="POST" aria-busy={submitting} onSubmit={handleSubmit}>
     <div className="draft-heading"><div><span className="eyebrow">Project brief</span><h2>Tell us about your project</h2><p className="muted">Your progress is saved privately in this browser as you type, so you can return and continue later on this device.</p></div><span className="draft-status" aria-live="polite">{savedAt|| (hydrated?"Draft not saved yet":"Preparing draft…")}</span></div>
     {showDraftNotice&&<div className="draft-resume" role="status"><div><strong>Welcome back — we found your saved enquiry.</strong><span>Your previous details have been restored. You can edit them or continue where you left off.</span></div><button type="button" className="text-action" onClick={clearDraft}>Clear saved draft</button></div>}
     <input type="hidden" name="form-name" value="project-enquiry"/>
