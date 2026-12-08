@@ -101,14 +101,14 @@ export function ProjectGallery({ projects }: { projects: readonly Project[] }) {
               <div className={`project-art project-art-${index % 8}`}>
                 {evidence ? (
                   <>
-                    <img className="project-evidence-thumb" src={evidence.src} alt={evidence.alt} />
+                    <img className="project-evidence-thumb" src={evidence.src} alt={evidence.alt} loading="lazy" decoding="async" />
                     <span className="evidence-card-label">IMPLEMENTATION EVIDENCE</span>
                   </>
                 ) : visualSlug ? (
                   <>
                     <img
                       src={`/projects/${visualSlug}.svg`}
-                      alt={`Conceptual illustration for ${project.title}`}
+                      alt={`Conceptual illustration for ${project.title}`}\n                      loading="lazy"\n                      decoding="async"
                     />
                     <span className="evidence-card-label">CONCEPTUAL ILLUSTRATION</span>
                   </>
