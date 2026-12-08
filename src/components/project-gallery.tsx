@@ -68,7 +68,7 @@ export function ProjectGallery({ projects }: { projects: readonly Project[] }) {
           />
         </div>
 
-        <div className="portfolio-filters" aria-label="Filter projects">
+        <div className="portfolio-filters" role="group" aria-label="Filter projects by discipline">
           {filters.map((filter) => (
             <button
               type="button"
